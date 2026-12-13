@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaywon's Expenses</title>
+    <link rel="stylesheet" href="expense.css">
+</head>
+<body>
+     <div class="aside-main-container">
+    <aside class="side-bar">
+        <h2>Jaywon Tracker</h2>
+        <nav class="navbar">
+            <a href="#">Dashboard</a>
+             <a href="#">History</a>
+              <a href="#">Settings</a>
+               <a href="#">About</a>
+        </nav>
+    </aside>
+
+    <main>
+
+        <header class="head">
+        <div>
+        <h1>Welcome back, Jaywon!</h1>
+        <p>Here's your finance overview</p>
+        </div>
+
+        <input type="date">
+      </header>
+
+    <section class="all-expense">
+        <div class="expense-details">
+            <h1 id="total-balance">2000</h1>
+            <p>Total Balance</p>
+        </div>
+
+
+        <div class="expense-details">
+            <h1 id="total-Income">3000</h1>
+            <p>Total Income</p>
+        </div>
+
+        <div class="expense-details">
+            <h1 id="total-expenses">4000</h1>
+            <p>Total Expenses</p>
+        </div>
+
+        <div class="expense-details">
+            <h1 id="Transactions">4</h1>
+            <p>Transactions</p>
+        </div>
+    </section>
+
+
+    <section class="input-section">
+        <div class="expense-input">
+            <input id="expense-name" placeholder="Expense name">
+            <input id="expense-amount">
+            <button>Add Transaction</button>
+        </div>
+
+        <div class="expense-overview">
+            <h2>spending overview</h2>
+        </div>
+    </section>
+    </main>
+    </div>
+    <script src="expense.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+* {
+    border: 0;
+    padding: 0;
+}
+
+body {
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    
+}
+
+
+.head div h1 {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 1px;
+}
+
+.head div p {
+    color: rgba(57, 54, 54, 0.966);
+    font-size: 15px;
+    margin-top: 2px;
+}
+
+.side-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: navy;
+    color: white;
+    height: 100vh;
+    width: 240px;
+    text-align: left;
+
+}
+
+.side-bar h2 {
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    
+}
+
+.navbar a {
+    text-decoration: none;
+    color: rgb(173, 166, 166);
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+
+.navbar a:hover {
+    background-color: blue;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 6px;
+
+}
+
+
+.all-expense {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    background-color: whitesmoke;
+    
+}
+
+.expense-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+.expense-details h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.expense-details p {
+    font-size: 14px;
+    color: gray;
+}
+
+
+.input-section {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    column-gap: 10px;
+    background-color: whitesmoke;
+}
+
+.expense-input {
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 20px;
+}
+
+
+.expense-input input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    font-size: 14px;
+    outline: none;
+}
+
+.expense-input button {
+    padding: 10px;
+    border-radius: 5px;
+    background-color: navy;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.expense-input button:hover {
+    background-color: blue;
+    transform: translateY(-2px);
+}
+
+.expense-overview {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow:  0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.expense-overview h2 {
+    font-size: 20px;
+    color: navy;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.aside-main-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+
+@media (max-width: 900px) {
+    .all-expense {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .side-bar {
+        
+    }
+}
+
+@media (max-width: 600px) {
+    .all-expense {
+        grid-template-columns: 1fr;
+    }
+
+    .input-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+
+    .side-bar {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .aside-main-container {
+        flex-direction: column;
+        background-color: red;
+    }
+
+    .head {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    main {
+        
+    }
+
+    .side-bar {
+        padding-right: 20px;
+    }
+}
+
+.head input[type="date"] {
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+    color: black;
+}
+
+
