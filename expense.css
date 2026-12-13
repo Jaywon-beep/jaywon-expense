@@ -230,4 +230,39 @@ main {
     color: black;
 }
 
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid lightgray;
+}
+
+
+.transaction-name {
+    color: navy;
+}
+
+.transaction-amount {
+    color: green;
+    font-weight: bold;
+}
+
+.delete-button {
+    background-color: red;
+    color: white;
+    padding: 6px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+
+.delete-button:hover {
+    transform: translateY(-2px);
+    background-color: brown;
+}
+
 
